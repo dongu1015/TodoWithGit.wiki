@@ -7,6 +7,9 @@
   3. 프로젝트에 필요한 오픈소스(TodoMVC) 사용 및 이해
 - 사용 기술 : Django, GitPython, JavaScript, Webpack, HTML/CSS
 
+
+
+
 ## 역할 분담
 ### 김기룡 : 백엔드 구현, API 설계, GitPython 연동
 - TodoMVC 오픈소스 코드 내 프론트엔드와 새로 추가한 기능들에 대해 필요한 API 파악 및 설계
@@ -16,6 +19,9 @@
 - TodoMVC오픈소스 코드 내 프론트엔드 자바스크립트를 이용한 추가 기능구현
 - 웹 내 Git연결, 커밋, 푸시를 위한 Web UI 구성
 - 프론트엔드 서버 - 백엔드 서버 통신을 위한 HTTP 주소 연결
+
+
+
 
 ## 설치 및 실행 방법
 ### 1. 백엔드
@@ -28,6 +34,9 @@
 `npm install`
 `npm start`
 
+
+
+
 ## 폴더 및 파일 구조 설명
 - TodoGit/ : 프로젝트 폴더
 - backend/ : 벡엔드 폴더
@@ -39,6 +48,9 @@
 - todo.controller.js : 기능들을 처리하는 컴트롤러 js 파일
 - webpack/ : 웹팩 설정 폴더
 - webpack.dev.js : 개발용 빌드 설정
+
+
+
 
 ## API 목록
 - GET | /api/branches/ | 로컬 브랜치 목록 조회
