@@ -37,16 +37,16 @@ webpack/ : 웹팩 설정 폴더
 webpack.dev.js : 개발용 빌드 설정
 
 ## API 목록
-> GET | /api/branches/ | 로컬 브랜치 목록 조회
-GET | /api/all-branches-files/ | 모든 브랜치의 파일 목록 조회
-GET | /api/files/all/?branch=브랜치명 | 특정 브랜치의 전체 파일 목록
-GET | /api/changed-files/?branch=브랜치명 | 특정 브랜치의 변경된 파일 목록
-POST | /api/commit/ | 변경 사항 커밋
-POST | /api/setup-user/ | Git 사용자 정보 설정
-POST | /api/branches/create/ | 브랜치 생성
-POST | /api/branches/delete/ | 브랜치 삭제
-POST | /api/set-remote/ | 원격 저장소 URL 설정
-POST | /api/push/ | 원격 저장소로 push
+- GET | /api/branches/ | 로컬 브랜치 목록 조회
+- GET | /api/all-branches-files/ | 모든 브랜치의 파일 목록 조회
+- GET | /api/files/all/?branch=브랜치명 | 특정 브랜치의 전체 파일 목록
+- GET | /api/changed-files/?branch=브랜치명 | 특정 브랜치의 변경된 파일 목록
+- POST | /api/commit/ | 변경 사항 커밋
+- POST | /api/setup-user/ | Git 사용자 정보 설정
+- POST | /api/branches/create/ | 브랜치 생성
+- POST | /api/branches/delete/ | 브랜치 삭제
+- POST | /api/set-remote/ | 원격 저장소 URL 설정
+- POST | /api/push/ | 원격 저장소로 push
 
 
 
