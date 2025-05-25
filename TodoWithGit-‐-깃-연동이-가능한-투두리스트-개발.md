@@ -8,11 +8,11 @@
 - 사용 기술 : Django, GitPython, JavaScript, Webpack, HTML/CSS
 
 ## 역할 분담
-김기룡 : 백엔드 구현, API 설계, GitPython 연동
+### 김기룡 : 백엔드 구현, API 설계, GitPython 연동
 - TodoMVC 오픈소스 코드 내 프론트엔드와 새로 추가한 기능들에 대해 필요한 API 파악 및 설계
 - Git 명령어를 Python 코드로 직접 실핼할 수 있게 Repo() 객체를 통해 특정 Git 저장소를 로드하고 명령어 실행 가능하게 GitPython 연동
 - 필수 기능(커밋, 커밋메시지, 브랜치 목록, 푸시, 원격 저장소 연결) API 구현
-강동원 : 프론트엔드 기능 구현, UI 구성
+### 강동원 : 프론트엔드 기능 구현, UI 구성
 - TodoMVC오픈소스 코드 내 프론트엔드 자바스크립트를 이용한 추가 기능구현
 - 웹 내 Git연결, 커밋, 푸시를 위한 Web UI 구성
 - 프론트엔드 서버 - 백엔드 서버 통신을 위한 HTTP 주소 연결
