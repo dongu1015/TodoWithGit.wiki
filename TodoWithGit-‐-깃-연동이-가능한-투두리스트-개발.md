@@ -18,27 +18,27 @@
 - 프론트엔드 서버 - 백엔드 서버 통신을 위한 HTTP 주소 연결
 
 ## 설치 및 실행 방법
-1. 백엔드
+### 1. 백엔드
 cd backend
 `python -m venv .venv`
 `.venv\Scripts\activate`
 `python manage.py runserver`
-2. 프론트엔드
+### 2. 프론트엔드
 `cd frontend`
 `npm install`
 `npm start`
 
 ## 폴더 및 파일 구조 설명
-TodoGit/ : 프로젝트 폴더
-backend/ : 벡엔드 폴더
-todoapp/ : Django기반의 앱
-views.py : 핵심 API 로직으로 구현된 파일
-urls.py : views.py의 함수들과 URL 경로를 연결하는 파일
-manage.py : Django 서버를 관리하는 명령어를 실행할 수 있는 CLI 도구
-frontend/ : 프론트엔드 폴더
-todo.controller.js : 기능들을 처리하는 컴트롤러 js 파일
-webpack/ : 웹팩 설정 폴더
-webpack.dev.js : 개발용 빌드 설정
+- TodoGit/ : 프로젝트 폴더
+- backend/ : 벡엔드 폴더
+- todoapp/ : Django기반의 앱
+- views.py : 핵심 API 로직으로 구현된 파일
+- urls.py : views.py의 함수들과 URL 경로를 연결하는 파일
+- manage.py : Django 서버를 관리하는 명령어를 실행할 수 있는 CLI 도구
+- frontend/ : 프론트엔드 폴더
+- todo.controller.js : 기능들을 처리하는 컴트롤러 js 파일
+- webpack/ : 웹팩 설정 폴더
+- webpack.dev.js : 개발용 빌드 설정
 
 ## API 목록
 - GET | /api/branches/ | 로컬 브랜치 목록 조회
