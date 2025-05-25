@@ -19,7 +19,7 @@
 
 ## 설치 및 실행 방법
 ### 1. 백엔드
-cd backend
+`cd backend`
 `python -m venv .venv`
 `.venv\Scripts\activate`
 `python manage.py runserver`
